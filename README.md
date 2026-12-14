@@ -71,3 +71,70 @@ Data Science Intern — Oasis Infobyte
 Oasis Infobyte for providing this opportunity to develop practical Data Science and Machine Learning skills.
 
 #OIBSIP #DataScience #MachineLearning
+
+---
+
+## Task 4 - Email Spam Detection Using NLP
+
+An end-to-end Natural Language Processing and Machine Learning
+project for classifying messages as spam or legitimate (ham).
+
+### Project Highlights
+
+- UCI SMS Spam Collection dataset
+- 5,129 cleaned messages
+- Text preprocessing and TF-IDF vectorization
+- Unigram and bigram feature extraction
+- Multinomial Naive Bayes, Logistic Regression and Linear SVM
+- Stratified 5-fold cross-validation
+- Hyperparameter optimization
+- Confusion matrix and precision-recall analysis
+- Spam and ham word clouds
+- Feature importance analysis
+- Reusable prediction script
+- Serialized and verified classification pipeline
+
+### Final Model Performance
+
+| Metric | Score |
+|---|---:|
+| Best Model | Multinomial Naive Bayes |
+| Accuracy | 98.25% |
+| Precision | 97.37% |
+| Recall | 88.10% |
+| F1-Score | 92.50% |
+| Cross-Validation F1 | 93.24% |
+| Average Precision | 96.94% |
+
+### Project Visualizations
+
+![Model Comparison](Task4_Email_Spam_Detection/images/model_comparison.png)
+
+![Confusion Matrix](Task4_Email_Spam_Detection/images/confusion_matrix.png)
+
+![Spam Word Cloud](Task4_Email_Spam_Detection/images/spam_wordcloud.png)
+
+### Project Directory
+
+[Explore Task 4 - Email Spam Detection](Task4_Email_Spam_Detection/)
+
+### Limitations
+
+The model uses historical SMS messages as a proxy for email spam.
+Performance on modern email datasets may differ.
+
+The raw dataset is excluded from the public repository pending
+verification of redistribution permissions.
+
+---
+
+## Internship Project Completion
+
+| Task | Project | Status |
+|---|---|---|
+| Task 1 | Iris Flower Classification | Completed |
+| Task 3 | Car Price Prediction | Completed |
+| Task 4 | Email Spam Detection | Completed |
+
+**All three selected Data Science internship projects completed.**
+

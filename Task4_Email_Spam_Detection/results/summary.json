@@ -1,0 +1,35 @@
+{
+  "raw_rows": 5574,
+  "clean_rows": 5129,
+  "train_rows": 4103,
+  "test_rows": 1026,
+  "clean_counts": {
+    "ham": 4500,
+    "spam": 629
+  },
+  "model": "MultinomialNB",
+  "parameters": {
+    "model": "MultinomialNB()",
+    "model__alpha": "0.1",
+    "tfidf__min_df": "1",
+    "tfidf__ngram_range": "(1, 2)"
+  },
+  "cv_f1": 0.9323833907666146,
+  "test": {
+    "accuracy": 0.9824561403508771,
+    "precision": 0.9736842105263158,
+    "recall": 0.8809523809523809,
+    "f1": 0.925,
+    "average_precision": 0.9693683879648857
+  },
+  "confusion_matrix": [
+    [
+      897,
+      3
+    ],
+    [
+      15,
+      111
+    ]
+  ]
+}

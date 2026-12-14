@@ -33,3 +33,7 @@ Task3_Car_Price_Prediction/data/*.csv
 # Row-level dataset exports
 Task3_Car_Price_Prediction/results/test_predictions.csv
 Task3_Car_Price_Prediction/results/largest_prediction_errors.csv
+
+# Task 4 - Local dataset and environment
+Task4_Email_Spam_Detection/data/SMSSpamCollection
+Task4_Email_Spam_Detection/.venv-10/
