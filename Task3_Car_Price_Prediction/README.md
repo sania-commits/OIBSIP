@@ -341,7 +341,10 @@ Task3_Car_Price_Prediction/
     ├── sample_predictions.csv
     └── test_predictions.csv
 ```
-
+**Note:** Dataset CSV files and individual prediction reports
+are excluded from the public repository pending dataset
+redistribution permission. These files can be generated
+locally by executing the notebook.
 ---
 
 ## 🚀 Installation and Execution
