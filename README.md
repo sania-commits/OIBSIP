@@ -38,6 +38,28 @@ This repository contains machine learning and data science projects developed as
 - Cross-validation accuracy: 95.83%
 - Test accuracy: 93.33%
 
+## Task 3 - Car Price Prediction
+
+An end-to-end machine learning project for historical used-car
+price prediction using the CarDekho dataset.
+
+### Key Achievements
+
+- 6,907 cleaned vehicle records
+- 15 input features
+- Six regression algorithms
+- Advanced feature engineering
+- Five-fold cross-validation
+- Randomized hyperparameter optimization
+- Tuned Gradient Boosting Regressor
+- Test R² of 0.9245
+- Test RMSE of ₹129,243.77
+- 73.21% RMSE reduction over baseline
+- Permutation feature importance
+- Serialized and verified prediction pipeline
+
+[View Complete Project](Task3_Car_Price_Prediction/)
+
 ## Author
 
 **Sania Anjum**

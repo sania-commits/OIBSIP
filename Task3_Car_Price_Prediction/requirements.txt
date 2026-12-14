@@ -1,0 +1,11 @@
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.10.0
+xgboost==3.4.1
+joblib==1.6.0
+notebook==7.6.6
+ipykernel==7.4.0
+pillow==13.0.0
+jinja2==3.1.6

@@ -1,0 +1,37 @@
+{
+    "model_name": "Gradient Boosting (Tuned)",
+    "reference_year": 2020,
+    "total_records": 6907,
+    "training_records": 5525,
+    "testing_records": 1382,
+    "input_features": 15,
+    "cv_rmse": 155188.78180856156,
+    "cv_r2": 0.9122941691495564,
+    "training_metrics": {
+        "MAE": 58171.95838850848,
+        "RMSE": 82599.90162239758,
+        "R2": 0.9758976451826826,
+        "MAPE (%)": 15.14452381631376
+    },
+    "testing_metrics": {
+        "MAE": 73577.56571483938,
+        "RMSE": 129243.76816013934,
+        "R2": 0.9245015592181596,
+        "MAPE (%)": 17.776812632758972
+    },
+    "baseline_test_metrics": {
+        "MAE": 264579.1099855282,
+        "RMSE": 482358.8324120334,
+        "R2": -0.05162095117852883,
+        "MAPE (%)": 79.03513008806871
+    },
+    "test_rmse_improvement_percentage": 73.2058875103714,
+    "training_time_seconds": 5.033586237000236,
+    "top_5_features": [
+        "Max_Power_BHP",
+        "Car_Age",
+        "Brand",
+        "km_driven",
+        "Engine_CC"
+    ]
+}

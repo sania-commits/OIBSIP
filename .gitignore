@@ -21,3 +21,15 @@ __pycache__/
 # System files
 .DS_Store
 Thumbs.db
+
+*:Zone.Identifier
+
+# Windows download metadata
+*:Zone.Identifier
+
+# Task 3 datasets pending redistribution verification
+Task3_Car_Price_Prediction/data/*.csv
+
+# Row-level dataset exports
+Task3_Car_Price_Prediction/results/test_predictions.csv
+Task3_Car_Price_Prediction/results/largest_prediction_errors.csv

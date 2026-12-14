@@ -1,0 +1,58 @@
+{
+    "project": "OIBSIP Task 3 - Car Price Prediction",
+    "author": "Sania Anjum",
+    "model_name": "Gradient Boosting (Tuned)",
+    "reference_year": 2020,
+    "target": "selling_price",
+    "currency": "INR",
+    "input_features": [
+        "km_driven",
+        "fuel",
+        "seller_type",
+        "transmission",
+        "owner",
+        "seats",
+        "Engine_CC",
+        "Max_Power_BHP",
+        "Mileage_Unit",
+        "Car_Age",
+        "Brand",
+        "KM_Per_Year",
+        "Power_to_Engine_Ratio",
+        "Mileage_KMPL",
+        "Mileage_KMPKG"
+    ],
+    "numerical_features": [
+        "km_driven",
+        "seats",
+        "Engine_CC",
+        "Max_Power_BHP",
+        "Car_Age",
+        "KM_Per_Year",
+        "Power_to_Engine_Ratio",
+        "Mileage_KMPL",
+        "Mileage_KMPKG"
+    ],
+    "categorical_features": [
+        "fuel",
+        "seller_type",
+        "transmission",
+        "owner",
+        "Mileage_Unit",
+        "Brand"
+    ],
+    "test_metrics": {
+        "MAE": 73577.56571483938,
+        "RMSE": 129243.76816013934,
+        "R2": 0.9245015592181596,
+        "MAPE (%)": 17.776812632758972
+    },
+    "library_versions": {
+        "python": "3.12.3",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scikit_learn": "1.10.0",
+        "xgboost": "3.4.1",
+        "joblib": "1.6.0"
+    }
+}
